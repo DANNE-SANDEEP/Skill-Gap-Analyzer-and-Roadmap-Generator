@@ -1,5 +1,5 @@
-# ResumeAI - ATS Optimization Tool
-ResumeAI is an advanced Applicant Tracking System (ATS) optimization tool that helps job seekers improve their resumes for specific job applications. Powered by Google's Gemini 2.0 AI, this tool analyzes resumes against job descriptions to provide detailed insights, recommendations, and a match score.
+# Skill Gap Analyzer and Roadmap Generator
+This is an advanced Applicant Tracking System (ATS) optimization tool that helps job seekers improve their resumes for specific job applications. Powered by Google's Gemini 2.0 AI, this tool analyzes resumes against job descriptions to provide detailed insights, recommendations, and a match score.
 
 ## Features
 
